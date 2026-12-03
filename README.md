@@ -19,7 +19,8 @@ Add `--vs 2026-11-06` to also compare with another day (same track and direction
 One-time setup: `python3 -m pip install -r requirements.txt`.
 
 A day can mix bikes and directions. Each bike and direction gets its own folder,
-`output/analysis_<date>/` (or `analysis_<date>_<bike>_<cw|ccw>/` when a day has more than one).
+`output/analysis_<date>/` (or `analysis_<date>_<bike>_<cw|ccw>/` when a day has more than one,
+with the track's id before the bike when the date covers more than one track).
 
 ## What each output is
 
@@ -32,7 +33,7 @@ A day can mix bikes and directions. Each bike and direction gets its own folder,
 | `sections.csv`, `lap_sections.csv` | Every piece's time on every lap |
 | `corners.csv` | The corners found on the day, with the position of each apex |
 | `corner_phases*.csv` | Per corner: brake point, peak braking g, slowest point, throttle pickup, coasting |
-| `tire_check.md` / `.csv` | Tire-wear signal: turns whose mid-corner speed and grip fell every session |
+| `tire_check.md` / `.csv` | Tire-wear signal: turns whose mid-corner speed and grip fell from the first session to the last |
 | `chicane.md` / `.png` / `_laps.csv` | Only where the track defines a cone chicane: its estimated cost per lap |
 | `vs_<bike>_<date>/compare.md` | With `--vs`: piece-by-piece comparison, braking/entry vs drive/straights |
 

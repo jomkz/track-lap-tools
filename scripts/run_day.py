@@ -7,8 +7,9 @@ Usage:
     python3 -I scripts/run_day.py path/to/a_0225.xrk path/to/a_0226.xrk
 
 Works at any track. Files from one day can mix bikes and directions: they are grouped by track, bike
-and direction (all from GPS), and each group gets its own folder, output/analysis_<date>[_<bike>_<dir>]/
-(no suffix when the day has one group). --vs compares each group with the laps in the --vs files that
+and direction (all from GPS), and each group gets its own folder,
+output/analysis_<date>[_<track>][_<bike>_<dir>]/ (no suffix when the day has one group; the track's id
+only when the date covers more than one track). --vs compares each group with the laps in the --vs files that
 share its track and direction.
 Steps per group: xrk_laps.py (lap table, direction, consistency, fade), xrk_ideal_lap.py (ideal lap,
 corners, map, speed trace), xrk_tire.py (tire-wear signal), xrk_chicane.py (only where the track
