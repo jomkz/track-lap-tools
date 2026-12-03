@@ -23,7 +23,8 @@ each day full screen on a laptop or TV. Licensed AGPL-3.0 (see `LICENSE`).
   (libxrk decodes `.xrk`; numpy, scipy, matplotlib, pyarrow).
 - Tools: put a day's `.xrk` files in `raw/<date>/`, then `python3 -I scripts/run_day.py <date>`.
   Add `--vs <other date>` to compare two days (same track and direction only). Results go to
-  `output/analysis_<date>/` (with a `_<bike>_<cw|ccw>` suffix when a day has more than one group).
+  `output/analysis_<date>/` (with a `_<bike>_<cw|ccw>` suffix when a day has more than one group,
+  and the track's id before it when the date covers more than one track).
 - Viewer on Windows: double-click `viewer/start_windows.bat` (makes `.venv` on first run).
   On Linux: `bash viewer/start_linux.sh`. By hand: `python3 -I viewer/lapviewer.py`
   (`--folder`, `--port`, `--no-browser`, `--once`).
@@ -66,7 +67,8 @@ each day full screen on a laptop or TV. Licensed AGPL-3.0 (see `LICENSE`).
   from data without a guard that refuses when the data does not support it (the grip outline, the
   gear fit and the GPS-dropout check are the patterns to follow), and say on screen when a figure
   is an estimate.
-- Tire-wear signal: a turn whose mid-corner speed and grip fall in every session.
+- Tire-wear signal: a turn whose mid-corner speed and grip fall from the first session to the
+  last (the exact rule is in the docstring of `scripts/xrk_tire.py`).
 - Sessions can sit a few metres apart in GPS; align before comparing sessions or days.
 
 ## Rules for changes

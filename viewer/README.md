@@ -30,7 +30,7 @@ port, a second start only opens the browser on the one that is running.
 | Folder | What | Setting in `config.json` |
 |---|---|---|
 | `xrk/` | Where it looks for `.xrk` / `.xrz` files, including subfolders. Files dropped on the page are saved in `xrk/dropped/`. Point it at the folder Race Studio 3 saves to and new sessions show up on their own. Where a `.xrz` sits next to the `.xrk` of the same session, only the `.xrk` is read. | `xrk_folder` |
-| `summaries/<date>/` | Small results per day: `day.json` (everything the viewer shows), `sessions.csv`, `laps.csv`, one `<session>.json` per session. About 170 KB a day. Point this at a synced cloud folder (for example Google Drive for desktop) to get results there without uploading the large `.xrk` files. | `summary_folder` |
+| `summaries/<date>/` | Small results per day, one folder per analysis folder and named as it is without `analysis_` (so `<date>_<bike>_<cw|ccw>/` when a day has more than one group): `day.json` (everything the viewer shows), `sessions.csv`, `laps.csv`, one `<session>.json` per session. About 170 KB a day. Point this at a synced cloud folder (for example Google Drive for desktop) to get results there without uploading the large `.xrk` files. | `summary_folder` |
 | `data/` | Analysis cache (the same outputs `run_day.py` writes, plus logs). Safe to delete; it is rebuilt. | `data_folder` |
 
 `config.json` is created on first start. Relative paths are inside `viewer/`; absolute paths

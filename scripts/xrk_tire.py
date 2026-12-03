@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tire-wear signal: corners where mid-corner speed and grip fall session after session.
+"""Tire-wear signal: corners where mid-corner speed and grip fall from the first session to the last.
 
 Usage:
     python3 -I xrk_tire.py OUT_DIR FILE.xrk [FILE.xrk ...] [--turns FILE.csv]
